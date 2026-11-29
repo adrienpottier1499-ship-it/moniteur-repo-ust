@@ -318,7 +318,9 @@ const POINTS = DONNEES.graphique;
 const svg = document.getElementById("graphique");
 const infobulle = document.getElementById("infobulle");
 const NS = "http://www.w3.org/2000/svg";
-const MARGES = { haut: 22, droite: 112, bas: 26, gauche: 46 };  // place pour les axes
+// Place pour les axes. Sur un écran étroit (téléphone), on réduit la marge de droite
+// et on raccourcit les étiquettes du corridor, pour laisser la place aux courbes.
+const MARGES = { haut: 22, droite: 112, bas: 26, gauche: 46 };
 const HAUTEUR = 340;
 
 // Crée un élément SVG avec ses attributs, et l'ajoute au graphique
@@ -331,6 +333,10 @@ function trace(nom, attributs, parent = svg) {
 
 function dessiner() {
   const largeur = svg.clientWidth;
+  if (largeur < 150) return;   // graphique pas encore affiché : on attendra le prochain dessin
+  const etroit = largeur < 520;
+  MARGES.droite = etroit ? 62 : 112;
+  MARGES.gauche = etroit ? 40 : 46;
   svg.setAttribute("viewBox", `0 0 ${largeur} ${HAUTEUR}`);
   svg.innerHTML = "";
 
@@ -373,9 +379,9 @@ function dessiner() {
                      fill: "var(--bande)" });
   const dernier = POINTS[POINTS.length - 1];
   trace("text", { x: largeur - MARGES.droite + 8, y: y(dernier.plafond) + 4 })
-    .textContent = "plafond SRF " + nombre(dernier.plafond, 2);
+    .textContent = (etroit ? "SRF " : "plafond SRF ") + nombre(dernier.plafond, 2);
   trace("text", { x: largeur - MARGES.droite + 8, y: y(dernier.plancher) + 4 })
-    .textContent = "plancher RRP " + nombre(dernier.plancher, 2);
+    .textContent = (etroit ? "RRP " : "plancher RRP ") + nombre(dernier.plancher, 2);
 
   // --- Les courbes. Une valeur manquante (null) interrompt la courbe ---
   function courbe(cle, attributs, enMarches = false) {
@@ -414,7 +420,9 @@ function dessiner() {
   const pointSofr = trace("circle", { r: 4, fill: "var(--sofr)", visibility: "hidden" });
   const zone = trace("rect", { x: MARGES.gauche, y: 0, width: zoneL, height: HAUTEUR, fill: "transparent" });
 
-  zone.addEventListener("mousemove", evenement => {
+  // « pointer » réagit à la souris comme au doigt : sur iPhone, toucher le graphique
+  // affiche l'infobulle du jour touché
+  function montrerJour(evenement) {
     const cadre = svg.getBoundingClientRect();
     const sourisX = evenement.clientX - cadre.left;
     const i = Math.max(0, Math.min(POINTS.length - 1,
@@ -442,10 +450,14 @@ function dessiner() {
     infobulle.style.display = "block";
     // L'infobulle se place à droite du curseur, ou à gauche si on est près du bord
     const aDroite = x(i) + 16 + infobulle.offsetWidth < largeur;
-    infobulle.style.left = (aDroite ? x(i) + 16 : x(i) - 16 - infobulle.offsetWidth) + "px";
+    const gauche = aDroite ? x(i) + 16 : x(i) - 16 - infobulle.offsetWidth;
+    // Sur un écran étroit, on garde l'infobulle entièrement visible
+    infobulle.style.left = Math.max(0, Math.min(gauche, largeur - infobulle.offsetWidth)) + "px";
     infobulle.style.top = MARGES.haut + "px";
-  });
-  zone.addEventListener("mouseleave", () => {
+  }
+  zone.addEventListener("pointermove", montrerJour);
+  zone.addEventListener("pointerdown", montrerJour);
+  zone.addEventListener("pointerleave", () => {
     repere.setAttribute("visibility", "hidden");
     pointSofr.setAttribute("visibility", "hidden");
     infobulle.style.display = "none";
