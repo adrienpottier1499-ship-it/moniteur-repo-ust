@@ -1,0 +1,2 @@
+# Bibliothèques Python nécessaires (installées automatiquement par GitHub)
+pandas>=2.2

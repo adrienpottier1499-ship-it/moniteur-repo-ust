@@ -1,0 +1,13 @@
+# Fichiers qui restent UNIQUEMENT sur le Mac (jamais envoyés sur GitHub)
+
+# Informations personnelles
+CLAUDE.md
+automatisation/
+
+# Fichiers produits à chaque lancement (le serveur les recrée)
+logs/
+moniteur.html
+__pycache__/
+
+# Fichiers système macOS
+.DS_Store

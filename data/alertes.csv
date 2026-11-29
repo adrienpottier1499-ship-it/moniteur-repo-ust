@@ -1,0 +1,120 @@
+date,alerte,niveau,valeur,unite
+2025-12-01,Dispersion p99 − p1,vigilance,21.0,pb
+2025-12-01,Recours au SRF,tension,26.0,Md$
+2025-12-01,SOFR − IORB,tension,22.0,pb
+2025-12-01,SOFR − TGCR,tension,5.0,pb
+2025-12-01,p99 au-dessus du plafond,tension,21.0,pb
+2025-12-02,Dispersion p99 − p1,vigilance,18.0,pb
+2025-12-02,Recours au SRF,tension,10.257,Md$
+2025-12-02,SOFR − IORB,tension,11.0,pb
+2025-12-02,SOFR − TGCR,tension,5.0,pb
+2025-12-02,Saut de SOFR − IORB,tension,-11.0,pb
+2025-12-02,p99 au-dessus du plafond,tension,12.0,pb
+2025-12-03,SOFR − IORB,vigilance,5.0,pb
+2025-12-03,SOFR − TGCR,tension,5.0,pb
+2025-12-03,Saut de SOFR − IORB,vigilance,-6.0,pb
+2025-12-04,SOFR − TGCR,tension,5.0,pb
+2025-12-08,SOFR − IORB,vigilance,5.0,pb
+2025-12-08,p99 au-dessus du plafond,vigilance,5.0,pb
+2025-12-11,Dispersion p99 − p1,tension,29.0,pb
+2025-12-11,SOFR − TGCR,vigilance,4.0,pb
+2025-12-11,p99 au-dessus du plafond,tension,15.0,pb
+2025-12-15,Dispersion p99 − p1,vigilance,18.0,pb
+2025-12-15,Recours au SRF,tension,16.801,Md$
+2025-12-15,SOFR − IORB,tension,10.0,pb
+2025-12-15,Saut de SOFR − IORB,vigilance,8.0,pb
+2025-12-15,p99 au-dessus du plafond,tension,10.0,pb
+2025-12-16,Recours au SRF,vigilance,4.0,Md$
+2025-12-16,SOFR − TGCR,tension,5.0,pb
+2025-12-16,Saut de SOFR − IORB,vigilance,-6.0,pb
+2025-12-26,Dispersion p99 − p1,vigilance,21.0,pb
+2025-12-26,Recours au SRF,tension,17.251,Md$
+2025-12-26,SOFR − IORB,tension,11.0,pb
+2025-12-26,Saut de SOFR − IORB,tension,10.0,pb
+2025-12-26,p99 au-dessus du plafond,tension,12.0,pb
+2025-12-29,Dispersion p99 − p1,vigilance,22.0,pb
+2025-12-29,Recours au SRF,tension,25.95,Md$
+2025-12-29,SOFR − IORB,tension,12.0,pb
+2025-12-29,p99 au-dessus du plafond,tension,14.0,pb
+2025-12-30,Dispersion p99 − p1,vigilance,20.0,pb
+2025-12-30,Recours au SRF,vigilance,3.0,Md$
+2025-12-30,SOFR − IORB,vigilance,6.0,pb
+2025-12-30,Saut de SOFR − IORB,vigilance,-6.0,pb
+2025-12-30,p99 au-dessus du plafond,vigilance,8.0,pb
+2025-12-31,Dispersion p99 − p1,tension,30.0,pb
+2025-12-31,Recours au SRF,tension,74.6,Md$
+2025-12-31,SOFR − IORB,tension,22.0,pb
+2025-12-31,SOFR − TGCR,tension,5.0,pb
+2025-12-31,Saut de SOFR − IORB,tension,16.0,pb
+2025-12-31,p99 au-dessus du plafond,tension,25.0,pb
+2026-01-02,Dispersion p99 − p1,vigilance,18.0,pb
+2026-01-02,Recours au SRF,tension,22.8,Md$
+2026-01-02,SOFR − IORB,tension,10.0,pb
+2026-01-02,SOFR − TGCR,tension,5.0,pb
+2026-01-02,Saut de SOFR − IORB,tension,-12.0,pb
+2026-01-02,p99 au-dessus du plafond,tension,12.0,pb
+2026-01-05,SOFR − IORB,vigilance,5.0,pb
+2026-01-05,SOFR − TGCR,vigilance,4.0,pb
+2026-01-05,Saut de SOFR − IORB,vigilance,-5.0,pb
+2026-01-06,SOFR − TGCR,vigilance,4.0,pb
+2026-01-20,Hausse du TGA sur 5 jours,vigilance,102.6,Md$
+2026-01-22,Hausse du TGA sur 5 jours,vigilance,111.4,Md$
+2026-02-17,Dispersion p99 − p1,vigilance,24.0,pb
+2026-02-17,Recours au SRF,tension,30.5,Md$
+2026-02-17,SOFR − IORB,vigilance,6.0,pb
+2026-02-17,SOFR − TGCR,vigilance,4.0,pb
+2026-02-17,Saut de SOFR − IORB,vigilance,5.0,pb
+2026-02-17,p99 au-dessus du plafond,tension,14.0,pb
+2026-02-18,Dispersion p99 − p1,vigilance,19.0,pb
+2026-02-18,SOFR − IORB,vigilance,8.0,pb
+2026-02-18,p99 au-dessus du plafond,tension,10.0,pb
+2026-02-19,Saut de SOFR − IORB,vigilance,-6.0,pb
+2026-03-02,Recours au SRF,vigilance,9.0,Md$
+2026-03-02,SOFR − IORB,vigilance,6.0,pb
+2026-03-02,p99 au-dessus du plafond,vigilance,7.0,pb
+2026-03-03,SOFR − IORB,vigilance,5.0,pb
+2026-03-16,SOFR − IORB,vigilance,5.0,pb
+2026-03-16,Saut de SOFR − IORB,vigilance,5.0,pb
+2026-03-17,Saut de SOFR − IORB,vigilance,-5.0,pb
+2026-03-31,Saut de SOFR − IORB,vigilance,5.0,pb
+2026-04-15,Hausse du TGA sur 5 jours,tension,227.3,Md$
+2026-04-15,Recours au SRF,tension,10.463,Md$
+2026-04-15,SOFR − IORB,vigilance,7.0,pb
+2026-04-15,Saut de SOFR − IORB,vigilance,6.0,pb
+2026-04-15,p99 au-dessus du plafond,vigilance,7.0,pb
+2026-04-16,Hausse du TGA sur 5 jours,tension,284.2,Md$
+2026-04-16,Saut de SOFR − IORB,vigilance,-5.0,pb
+2026-04-17,Hausse du TGA sur 5 jours,tension,295.4,Md$
+2026-04-20,Hausse du TGA sur 5 jours,tension,279.1,Md$
+2026-04-21,Hausse du TGA sur 5 jours,tension,250.0,Md$
+2026-05-26,Saut de SOFR − IORB,vigilance,8.0,pb
+2026-05-29,Hausse du TGA sur 5 jours,vigilance,118.0,Md$
+2026-06-12,Saut de SOFR − IORB,vigilance,5.0,pb
+2026-06-15,Hausse du TGA sur 5 jours,vigilance,135.6,Md$
+2026-06-16,Hausse du TGA sur 5 jours,tension,150.7,Md$
+2026-06-16,Saut de SOFR − IORB,vigilance,-6.0,pb
+2026-06-17,Hausse du TGA sur 5 jours,tension,155.4,Md$
+2026-06-18,Hausse du TGA sur 5 jours,vigilance,115.6,Md$
+2026-06-22,Hausse du TGA sur 5 jours,vigilance,126.8,Md$
+2026-06-30,Dispersion p99 − p1,vigilance,19.0,pb
+2026-06-30,SOFR − TGCR,vigilance,4.0,pb
+2026-06-30,Saut de SOFR − IORB,vigilance,6.0,pb
+2026-06-30,p99 au-dessus du plafond,vigilance,5.0,pb
+2026-07-09,Saut de SOFR − IORB,vigilance,-5.0,pb
+2026-07-13,Saut de SOFR − IORB,vigilance,5.0,pb
+2026-07-29,Hausse du TGA sur 5 jours,vigilance,135.0,Md$
+2026-07-30,Hausse du TGA sur 5 jours,vigilance,120.7,Md$
+2026-09-15,Hausse du TGA sur 5 jours,vigilance,111.6,Md$
+2026-09-16,Hausse du TGA sur 5 jours,vigilance,148.0,Md$
+2026-09-17,Dispersion p99 − p1,vigilance,23.0,pb
+2026-09-17,Hausse du TGA sur 5 jours,tension,154.6,Md$
+2026-09-18,Hausse du TGA sur 5 jours,tension,163.7,Md$
+2026-09-21,Hausse du TGA sur 5 jours,vigilance,133.2,Md$
+2026-09-30,Recours au SRF,vigilance,1.2,Md$
+2026-10-27,SOFR − IORB,vigilance,5.0,pb
+2026-10-30,SOFR − IORB,vigilance,5.0,pb
+2026-11-02,SOFR − IORB,vigilance,5.0,pb
+2026-11-03,SOFR − IORB,vigilance,7.0,pb
+2026-11-03,p99 au-dessus du plafond,vigilance,5.0,pb
+2026-11-25,SOFR − IORB,vigilance,5.0,pb
+2026-11-27,Recours au SRF,tension,23.15,Md$

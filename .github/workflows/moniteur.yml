@@ -1,0 +1,81 @@
+# Moniteur repo UST - la routine du matin, exécutée par GitHub (étape 6).
+#
+# Chaque jour de semaine, un serveur GitHub :
+#   1. récupère le projet (code + données déjà collectées) ;
+#   2. lance « python lancer.py --auto » (téléchargement, calculs, page) ;
+#   3. enregistre les nouvelles données dans le dépôt (historique conservé) ;
+#   4. publie moniteur.html sur GitHub Pages (l'adresse à mettre en favori sur l'iPhone).
+#
+# Si une étape échoue, GitHub envoie un e-mail au propriétaire du dépôt, et la page
+# publiée la veille reste en ligne.
+
+name: Moniteur repo UST
+
+on:
+  schedule:
+    # Le planificateur de GitHub est en heure UTC et ne connaît pas l'heure d'été.
+    # Deux passages pour avoir toujours un lancement vers 8 h 30 à New York :
+    #   12 h 30 UTC = 8 h 30 en été (EDT)   | 7 h 30 en hiver (EST)
+    #   13 h 30 UTC = 9 h 30 en été (EDT)   | 8 h 30 en hiver (EST)
+    # Un passage « en trop » ne gêne pas : il ne trouve simplement rien de nouveau.
+    # GitHub peut décaler un lancement de quelques minutes quand ses serveurs sont chargés.
+    - cron: "30 12 * * 1-5"
+    - cron: "30 13 * * 1-5"
+  workflow_dispatch:   # bouton « Run workflow » pour lancer à la main depuis GitHub
+
+# Deux lancements ne tournent jamais en même temps (sinon les données divergent)
+concurrency:
+  group: moniteur
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # enregistrer les nouvelles données dans le dépôt
+  pages: write      # publier la page
+  id-token: write   # exigé par GitHub Pages
+
+jobs:
+  moniteur:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    env:
+      TZ: America/New_York   # « aujourd'hui » = la journée à New York, pas en UTC
+    steps:
+      - name: Récupérer le projet
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer pandas
+        run: pip install -r requirements.txt
+
+      - name: Routine du matin
+        run: python lancer.py --auto
+
+      - name: Enregistrer les nouvelles données
+        run: |
+          git config user.name "moniteur-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          # On ne crée un enregistrement que si les données ont changé
+          git diff --cached --quiet || git commit -m "Données du $(date +%Y-%m-%d)"
+          git push
+
+      - name: Préparer la page
+        run: |
+          mkdir -p site
+          cp moniteur.html site/index.html
+
+      - name: Envoyer la page à GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Publier
+        id: publication
+        uses: actions/deploy-pages@v4
