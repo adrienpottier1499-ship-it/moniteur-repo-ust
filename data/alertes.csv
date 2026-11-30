@@ -118,3 +118,5 @@ date,alerte,niveau,valeur,unite
 2026-11-03,p99 au-dessus du plafond,vigilance,5.0,pb
 2026-11-25,SOFR − IORB,vigilance,5.0,pb
 2026-11-27,Recours au SRF,tension,23.15,Md$
+2026-11-27,SOFR − IORB,vigilance,8.0,pb
+2026-11-27,p99 au-dessus du plafond,vigilance,8.0,pb
