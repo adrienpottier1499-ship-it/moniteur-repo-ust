@@ -129,3 +129,6 @@ date,alerte,niveau,valeur,unite
 2026-12-01,Recours au SRF,tension,34.01,Md$
 2026-12-01,SOFR − IORB,tension,12.0,pb
 2026-12-01,p99 au-dessus du plafond,vigilance,9.0,pb
+2026-12-02,Recours au SRF,vigilance,2.604,Md$
+2026-12-02,SOFR − IORB,vigilance,9.0,pb
+2026-12-02,p99 au-dessus du plafond,vigilance,7.0,pb
