@@ -1,6 +1,4 @@
 date,type,detail
-2026-12-15,impôts,Échéance fiscale : acomptes des sociétés
-2026-12-15,règlement coupons,"Règlement de Treasuries : 119 Md$ (29-Year 11-Month, 9-Year 11-Month, 3-Year)"
 2026-12-24,période de fin d'année,Période de fin d'année (avant le 31/12)
 2026-12-25,marché fermé,Marché obligataire fermé (SIFMA)
 2026-12-28,période de fin d'année,Période de fin d'année (avant le 31/12)
@@ -12,3 +10,5 @@ date,type,detail
 2027-01-01,marché fermé,Marché obligataire fermé (SIFMA)
 2027-01-04,période de fin d'année,Période de fin d'année (après le 31/12)
 2027-01-05,période de fin d'année,Période de fin d'année (après le 31/12)
+2027-01-15,impôts,Échéance fiscale : acomptes des particuliers
+2027-01-15,règlement coupons,Règlement habituel de Notes/Bonds (montant non encore annoncé)
