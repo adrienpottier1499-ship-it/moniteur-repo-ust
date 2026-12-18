@@ -137,3 +137,4 @@ date,alerte,niveau,valeur,unite
 2026-12-10,Dispersion p99 − p1,tension,28.0,pb
 2026-12-15,SOFR − IORB,vigilance,5.0,pb
 2026-12-15,Saut de SOFR − IORB,vigilance,6.0,pb
+2026-12-16,Hausse du TGA sur 5 jours,vigilance,101.4,Md$
