@@ -140,3 +140,6 @@ date,alerte,niveau,valeur,unite
 2026-12-16,Hausse du TGA sur 5 jours,vigilance,101.4,Md$
 2026-12-18,Recours au SRF,vigilance,1.002,Md$
 2026-12-18,SOFR − TGCR,vigilance,4.0,pb
+2026-12-24,Dispersion p99 − p1,vigilance,18.0,pb
+2026-12-24,SOFR − IORB,vigilance,7.0,pb
+2026-12-24,p99 au-dessus du plafond,vigilance,5.0,pb
