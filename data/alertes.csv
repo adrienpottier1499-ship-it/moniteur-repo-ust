@@ -143,3 +143,5 @@ date,alerte,niveau,valeur,unite
 2026-12-24,Dispersion p99 − p1,vigilance,18.0,pb
 2026-12-24,SOFR − IORB,vigilance,7.0,pb
 2026-12-24,p99 au-dessus du plafond,vigilance,5.0,pb
+2026-12-28,SOFR − IORB,vigilance,7.0,pb
+2026-12-28,p99 au-dessus du plafond,vigilance,5.0,pb
