@@ -1,5 +1,4 @@
 date,type,detail
-2026-12-29,période de fin d'année,Période de fin d'année (avant le 31/12)
 2026-12-30,période de fin d'année,Période de fin d'année (avant le 31/12)
 2026-12-31,fin d'année,"Fin d'année : bilans au 31/12, tensions maximales"
 2026-12-31,règlement coupons,"Règlement de Treasuries : 207 Md$ (7-Year, 2-Year, 5-Year, 4-Year 10-Month)"
@@ -9,3 +8,4 @@ date,type,detail
 2027-01-15,impôts,Échéance fiscale : acomptes des particuliers
 2027-01-15,règlement coupons,Règlement habituel de Notes/Bonds (montant non encore annoncé)
 2027-01-18,marché fermé,Marché obligataire fermé (SIFMA)
+2027-01-29,fin de mois,Fin de mois
